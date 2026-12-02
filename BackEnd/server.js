@@ -8,7 +8,7 @@ app.use(express.json());
 app.use(cors());
 
 // Conecta o servidor diretamente à sua pasta Site2
-app.use(express.static(path.join(__dirname, '../Site2')));
+app.use(express.static(path.join(__dirname, '../Front-end')));
 
 const normalizarEmail = (email) => String(email || '').trim().toLowerCase();
 
